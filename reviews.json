@@ -1164,5 +1164,16 @@
     "stars": 5,
     "details": "Amazing product",
     "posted_at": "2026-12-18T15:37:51"
+  },
+  {
+    "id": 107,
+    "user_id": 230660053349171201,
+    "user_name": "glomy.",
+    "user_display": "Glomy",
+    "avatar_url": "https://raw.githubusercontent.com/INFINITY-DEV-cpu/infinity-shop-reviews/main/avatars/230660053349171201_ce9739f643130c7d6526ede66457b61f.png",
+    "product": "perm spoofer",
+    "stars": 5,
+    "details": "best customer service , best support , he spent hours with me , holllyyy shit , i will rate it like 50 stars if that was an option",
+    "posted_at": "2026-12-20T20:40:48.807419"
   }
 ]
